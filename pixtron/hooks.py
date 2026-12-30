@@ -174,9 +174,7 @@ app_license = "mit"
 # 	"all": [
 # 		"pixtron.tasks.all"
 # 	],
-# 	"daily": [
-# 		"pixtron.tasks.daily"
-# 	],
+# 	
 # 	"hourly": [
 # 		"pixtron.tasks.hourly"
 # 	],
@@ -279,3 +277,12 @@ app_license = "mit"
 # List of apps whose translatable strings should be excluded from this app's translations.
 # ignore_translatable_strings_from = []
 
+scheduler_events={
+"daily": ["pixtron.api.remainder"]
+}
+doctype_js = {"Warranty Claim" : "public/js/warranty.js"}
+extend_doctype_class = {
+"Warranty Claim": [
+        "pixtron.api.WarrantyClaimMixin"
+    ]
+}

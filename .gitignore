@@ -56,3 +56,4 @@ jspm_packages/
 
 # Studio app builds
 pixtron/public/app_builds
+node_modules/

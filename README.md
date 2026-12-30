@@ -1,33 +1,6 @@
-### Pixtron
-
-Tv Manufacturing
-
-### Installation
-
-You can install this app using the [bench](https://github.com/frappe/bench) CLI:
-
-```bash
-cd $PATH_TO_YOUR_BENCH
-bench get-app $URL_OF_THIS_REPO --branch version-16
-bench install-app pixtron
-```
-
-### Contributing
-
-This app uses `pre-commit` for code formatting and linting. Please [install pre-commit](https://pre-commit.com/#installation) and enable it for this repository:
-
-```bash
-cd apps/pixtron
-pre-commit install
-```
-
-Pre-commit is configured to use the following tools for checking and formatting your code:
-
-- ruff
-- eslint
-- prettier
-- pyupgrade
-
-### License
-
-mit
+## 1.Installation Request - apps\pixtron\pixtron\pixtron\doctype\installation_request\installation_request.js
+## 2.Installation completion - apps\pixtron\pixtron\pixtron\doctype\installation_completion\installation_completion.py
+## 3.Warranty register by the dealers- apps\pixtron\pixtron\pixtron\doctype\warranty_register
+## 4.Dealer wise Sale Report- apps\pixtron\pixtron\pixtron\doctype\dealer_sales_report
+## 5.Web-forms - apps\pixtron\pixtron\pixtron\web_form
+## 6.Js for warranty claim - apps\pixtron\pixtron\public\js

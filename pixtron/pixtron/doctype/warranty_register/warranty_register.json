@@ -1,0 +1,90 @@
+{
+ "actions": [],
+ "allow_bulk_edit": 1,
+ "allow_rename": 1,
+ "autoname": "WAR-REG-.###",
+ "creation": "2026-12-26 09:53:01.607881",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_rstm",
+  "enter_your_name",
+  "serial_no",
+  "warrenty_status",
+  "product",
+  "address_of_the_customer",
+  "customer_email_address",
+  "purchase_date"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_rstm",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "enter_your_name",
+   "fieldtype": "Data",
+   "label": "Enter the customer name:"
+  },
+  {
+   "fieldname": "serial_no",
+   "fieldtype": "Data",
+   "label": "Enter the Serial No"
+  },
+  {
+   "fieldname": "warrenty_status",
+   "fieldtype": "Data",
+   "label": "Product status"
+  },
+  {
+   "fieldname": "product",
+   "fieldtype": "Select",
+   "label": "Select the Tv Size",
+   "options": "43-inch\n55-inch\n65-inch"
+  },
+  {
+   "fieldname": "address_of_the_customer",
+   "fieldtype": "Small Text",
+   "label": "Address of the customer"
+  },
+  {
+   "fieldname": "customer_email_address",
+   "fieldtype": "Data",
+   "label": "Enter the customer email address"
+  },
+  {
+   "fieldname": "purchase_date",
+   "fieldtype": "Date",
+   "label": "Enter the purchase date of Customer"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "link_display_mode": "Search",
+ "links": [],
+ "modified": "2026-12-29 10:53:23.826835",
+ "modified_by": "Administrator",
+ "module": "Pixtron",
+ "name": "Warranty register",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}
